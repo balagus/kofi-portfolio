@@ -140,8 +140,8 @@
       <div class="wrap block">
         <header class="section-head reveal">
           <p class="eyebrow">Prototypes</p>
-          <h2>Two sketches for <em>the next form</em></h2>
-          <p>Interactive concepts for new inputs. They are not in the app yet, so try them here.</p>
+          <h2>Sketches for <em>what comes next</em></h2>
+          <p>Interactive concepts for new inputs and for the planned live tasting rooms. None of them are in the app yet, so try them here.</p>
         </header>
 
         <div class="protos">
@@ -193,7 +193,86 @@
             </div>
           </article>
         </div>
-        <p class="note">Dial categories follow the structure of the coffee taster’s flavour wheel. Not affiliated with or endorsed by the SCA.</p>
+
+        <article class="proto proto-wide reveal">
+          <div class="console" role="group" aria-label="Interactive prototype: room admin view">
+            <div class="rm" id="room">
+              <header class="rm-top">
+                <div class="rm-title">
+                  <span class="rm-live"><span class="pulse" aria-hidden="true"></span>Live</span>
+                  <p class="rm-name">Morning calibration</p>
+                  <span class="rm-code">Join code <b>K7Q·42M</b></span>
+                </div>
+                <div class="rm-top-end">
+                  <p class="rm-count"></p>
+                  <button type="button" class="rm-btn ghost rm-lock" aria-pressed="false">Lock room</button>
+                </div>
+              </header>
+
+              <div class="rm-body">
+                <section class="rm-card rm-clock" aria-label="Shared timer">
+                  <div class="rm-card-head">
+                    <p class="rm-kicker">Shared timer</p>
+                    <p class="rm-kicker rm-stage-count"></p>
+                  </div>
+                  <p class="rm-stage-name"></p>
+                  <p class="rm-time"></p>
+                  <div class="rm-bar" aria-hidden="true"><i></i></div>
+                  <div class="rm-clock-actions">
+                    <button type="button" class="rm-btn light rm-play">Start</button>
+                    <button type="button" class="rm-btn ghost rm-next">Next stage</button>
+                  </div>
+                  <p class="rm-sync"></p>
+                  <ol class="rm-stages" aria-label="Stages"></ol>
+                </section>
+
+                <section class="rm-card rm-table-card" aria-label="Scoring progress">
+                  <div class="rm-card-head">
+                    <p class="rm-kicker">The table</p>
+                    <p class="rm-progress"></p>
+                  </div>
+                  <div class="rm-scroll">
+                    <table class="rm-table">
+                      <caption class="rm-sr">Scores by grader and cup</caption>
+                      <thead></thead>
+                      <tbody></tbody>
+                      <tfoot></tfoot>
+                    </table>
+                  </div>
+                  <div class="rm-reveal" aria-live="polite">
+                    <p class="rm-reveal-text"></p>
+                    <div class="rm-reveal-actions">
+                      <button type="button" class="rm-btn ghost rm-reveal-wait" hidden>Wait</button>
+                      <button type="button" class="rm-btn cherry rm-reveal-go">Reveal samples</button>
+                      <button type="button" class="rm-btn ghost rm-reset" hidden>Reset demo</button>
+                    </div>
+                  </div>
+                </section>
+
+                <div class="rm-side">
+                  <section class="rm-card rm-lobby" aria-label="Waiting to join" tabindex="-1">
+                    <div class="rm-card-head">
+                      <p class="rm-kicker">Waiting to join</p>
+                      <b class="rm-badge"></b>
+                    </div>
+                    <ul></ul>
+                  </section>
+                  <section class="rm-card rm-feed" aria-label="Activity">
+                    <p class="rm-kicker">Activity</p>
+                    <ol></ol>
+                  </section>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="proto-copy">
+            <span class="tag">Concept 03</span>
+            <h3>Room admin</h3>
+            <p>The host’s screen for a live tasting room. Run one timer for every grader, let people in from the lobby, see who has scored which cup, and reveal the samples when the table is ready. Until then, graders see only cup codes.</p>
+          </div>
+        </article>
+
+        <p class="note">Dial categories follow the structure of the coffee taster’s flavour wheel. Not affiliated with or endorsed by the SCA. Names, places and scores in the room are made up.</p>
       </div>
     </section>
 
