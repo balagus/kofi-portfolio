@@ -19,6 +19,7 @@
       <a class="brand" href="#top"><img src="favicon.svg" alt="" width="26" height="26">Sensory Grading Tool</a>
       <nav aria-label="Sections">
         <a href="#grading">Grading</a>
+        <a href="#prototypes">Prototypes</a>
         <a href="#sessions">Cupping</a>
         <a href="#data">Your data</a>
         <a href="#roadmap">Roadmap</a>
@@ -135,6 +136,67 @@
       <p class="note">Forms follow the structure of the named standards. This project is not affiliated with or endorsed by the SCA.</p>
     </section>
 
+    <section class="tint" id="prototypes">
+      <div class="wrap block">
+        <header class="section-head reveal">
+          <p class="eyebrow">Prototypes</p>
+          <h2>Two sketches for <em>the next form</em></h2>
+          <p>Interactive concepts for new inputs. They are not in the app yet, so try them here.</p>
+        </header>
+
+        <div class="protos">
+          <article class="proto reveal">
+            <div class="phone" role="group" aria-label="Interactive prototype: flavour dial">
+              <div class="screen" id="dial">
+                <div class="status" aria-hidden="true"><span>9:41</span><span class="island"></span><span>Offline</span></div>
+                <p class="screen-title">Washed lot 12 <span>Dial</span></p>
+                <nav class="dial-crumbs" aria-label="Flavour wheel level"></nav>
+                <div class="dial-grid" role="group" aria-label="Flavour dial"></div>
+                <button type="button" class="dial-add" aria-pressed="false" hidden></button>
+                <div class="dial-notes" aria-live="polite" aria-label="Picked notes"></div>
+              </div>
+            </div>
+            <div class="proto-copy">
+              <span class="tag">Concept 01</span>
+              <h3>Flavour dial</h3>
+              <p>The flavour wheel on a nine-key pad. Tap a family to open it, keep tapping to get more specific, and stop at whatever depth you can taste. The back key appears right under your thumb, so stepping out is the same tap again.</p>
+            </div>
+          </article>
+
+          <article class="proto reveal">
+            <div class="phone" role="group" aria-label="Interactive prototype: swipe to score">
+              <div class="screen" id="swipe">
+                <div class="status" aria-hidden="true"><span>9:41</span><span class="island"></span><span>Offline</span></div>
+                <p class="screen-title">Washed lot 12 <span>Canvas</span></p>
+                <p class="sw-hint">Draw one stroke from left to right.</p>
+                <div class="sw-heads"></div>
+                <div class="sw-plot">
+                  <svg class="sw-curve" aria-hidden="true">
+                    <defs><linearGradient id="sw-area-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4442b" stop-opacity=".22"/><stop offset="1" stop-color="#c4442b" stop-opacity="0"/></linearGradient></defs>
+                    <path class="sw-area" d="" fill="url(#sw-area-fill)"/>
+                    <path class="sw-line" d=""/>
+                  </svg>
+                  <svg class="sw-trail" aria-hidden="true"><polyline points=""/></svg>
+                  <span class="sw-finger" aria-hidden="true"></span>
+                </div>
+                <div class="sw-foot">
+                  <p class="sw-average" aria-live="polite"></p>
+                  <button type="button" class="sw-demo">Demo</button>
+                  <button type="button" class="sw-reset">Reset</button>
+                </div>
+              </div>
+            </div>
+            <div class="proto-copy">
+              <span class="tag">Concept 02</span>
+              <h3>Swipe to score</h3>
+              <p>Every attribute on one canvas. Draw one line across and each column takes the score where the line crosses its middle. Drag up or down inside a single column, or use the arrow keys, to adjust it.</p>
+            </div>
+          </article>
+        </div>
+        <p class="note">Dial categories follow the structure of the coffee taster’s flavour wheel. Not affiliated with or endorsed by the SCA.</p>
+      </div>
+    </section>
+
     <section class="dark" id="sessions">
       <div class="wrap block split">
         <div class="reveal">
@@ -232,5 +294,6 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="prototypes.js"></script>
 </body>
 </html>

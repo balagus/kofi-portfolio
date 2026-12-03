@@ -235,6 +235,95 @@ legend b { color: var(--cherry); }
 .forms strong { display: block; font-weight: 600; margin-bottom: .2rem; }
 .forms span { color: var(--on-dark-muted); font-size: .92rem; }
 
+/* ---------- Prototypes ---------- */
+.protos { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 6vw, 5rem); margin-bottom: 2rem; }
+.proto { display: grid; justify-items: center; align-content: start; gap: 2.2rem; }
+.proto .phone { transform: none; width: min(21rem, 100%); }
+.proto .screen { align-content: start; min-height: 38rem; }
+.proto-copy { max-width: 26rem; text-align: center; }
+.proto-copy p { margin: 0; color: var(--muted); }
+#prototypes > .wrap > .note { text-align: center; margin: 0; }
+
+/* Flavour dial */
+.dial-crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem .3rem; min-height: 1.6rem; font: 500 .72rem var(--mono); color: var(--muted); }
+.dial-crumbs button { border: 0; background: none; padding: .2rem .3rem; border-radius: .4rem; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line); }
+.dial-crumbs button:hover { color: var(--ink); }
+.dial-crumbs [aria-current] { color: var(--cherry-text); text-decoration: none; cursor: default; }
+.dial-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; -webkit-tap-highlight-color: transparent; }
+.key {
+  position: relative; display: grid; place-content: center; justify-items: center; gap: .15rem;
+  aspect-ratio: 1; padding: .3rem; border-radius: .9rem;
+  border: 1px solid color-mix(in srgb, var(--c, var(--line)) 30%, var(--line));
+  background: color-mix(in srgb, var(--c, #fff) 12%, #fff);
+  font-size: .86rem; font-weight: 600; line-height: 1.15; text-align: center; overflow-wrap: anywhere;
+  transition: transform .12s, background .15s, border-color .15s, color .15s;
+}
+button.key:hover { background: color-mix(in srgb, var(--c, #fff) 20%, #fff); }
+button.key:active { transform: scale(.95); }
+.key::before { content: ""; position: absolute; top: .55rem; left: .55rem; width: .45rem; height: .45rem; border-radius: 50%; background: var(--c); }
+.key-group { border-width: 1px 1px 3px; }
+.key-more { font: 500 .66rem var(--mono); color: var(--muted); letter-spacing: .04em; }
+.key-badge { position: absolute; top: .35rem; right: .35rem; display: grid; place-items: center; min-width: 1.2rem; height: 1.2rem; padding: 0 .3rem; border-radius: 99px; background: var(--ink); color: #fff; font: 600 .66rem var(--mono); }
+.key.on, button.key.on:hover { background: var(--forest); border-color: var(--forest); color: #fff; }
+.key.on::before { background: var(--apricot); }
+.key.on .key-name::before { content: "✓ "; color: var(--apricot); }
+.key-back { --c: var(--ink); background: var(--paper); border: 1.5px dashed var(--muted); color: var(--ink); }
+.key-back::before { display: none; }
+button.key-back:hover { background: #fff; border-color: var(--ink); }
+.key-x { font: 400 2rem/1 var(--sans); }
+.key-back small { font: 500 .62rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.key-empty { --c: transparent; border: 1px dashed var(--line); background: transparent; }
+.key-empty::before { display: none; }
+.key.arrive { animation: arrive .32s var(--ease) both; }
+@keyframes arrive { from { opacity: 0; transform: scale(.82); } }
+.dial-add { justify-self: center; border: 1px dashed var(--forest); background: transparent; color: var(--forest); border-radius: 99px; padding: .4rem 1rem; font-size: .85rem; font-weight: 500; transition: background .15s, color .15s; }
+.dial-add:hover { background: rgb(29 59 47 / .07); }
+.dial-add[aria-pressed="true"] { border-style: solid; background: var(--forest); color: #fff; }
+.dial-add[hidden] { display: none; }
+.dial-notes { display: flex; flex-wrap: wrap; align-content: start; gap: .35rem; min-height: 4.2rem; padding-top: .7rem; border-top: 1px solid var(--line); }
+.dial-notes button { display: inline-flex; align-items: center; gap: .4rem; padding: .3rem .45rem .3rem .6rem; border: 1px solid var(--line); border-radius: 99px; background: #fff; font-size: .82rem; animation: pop .25s var(--ease); }
+.dial-notes button:hover { border-color: var(--cherry); }
+.dial-notes i { width: .55rem; height: .55rem; border-radius: 50%; background: var(--c); }
+.dial-notes b { font-weight: 400; color: var(--muted); line-height: 1; }
+.dial-empty { margin: 0; font-size: .82rem; color: var(--muted); }
+@keyframes pop { from { opacity: 0; transform: scale(.8); } }
+
+/* Swipe to score */
+.sw-hint { margin: -.4rem 0 0; font-size: .85rem; color: var(--muted); }
+.sw-heads { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: end; margin-bottom: -.4rem; }
+.sw-head { display: grid; justify-items: center; gap: .2rem; text-align: center; font-size: .74rem; font-weight: 600; line-height: 1.15; color: var(--muted); transition: color .15s; }
+.sw-head.is-set { color: var(--ink); }
+.sw-head b { min-width: 2.2rem; padding: .15rem .35rem; border-radius: 99px; font: 600 .78rem var(--mono); color: var(--muted); background: var(--sand); transition: background .15s, color .15s; }
+.sw-head.is-set b { background: var(--forest); color: #fff; }
+.sw-plot {
+  position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+  height: 15rem; border: 1px solid var(--ink); border-radius: .4rem; overflow: hidden;
+  /* ten score bands, like the paper sketch */
+  background: #fff repeating-linear-gradient(to bottom, transparent 0 calc(10% - 1px), var(--line) calc(10% - 1px) 10%);
+  touch-action: none; user-select: none; -webkit-user-select: none; cursor: crosshair;
+}
+.sw-col { grid-row: 1; outline: none; transition: background .15s; }
+.sw-col + .sw-col { border-left: 1px solid var(--ink); }
+.sw-col:hover { background: rgb(29 59 47 / .03); }
+.sw-col:focus-visible { background: rgb(196 68 43 / .07); box-shadow: inset 0 0 0 2px var(--cherry); }
+.sw-curve, .sw-trail { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.sw-curve { z-index: 1; }
+.sw-line { fill: none; stroke: var(--cherry); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.sw-trail { z-index: 2; transition: opacity .8s ease .2s; }
+.sw-trail polyline { fill: none; stroke: var(--apricot); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; opacity: .45; }
+.sw-trail.fade { opacity: 0; }
+.sw-finger {
+  position: absolute; z-index: 3; left: 0; top: 0; width: 2.6rem; height: 2.6rem; margin: -1.3rem 0 0 -1.3rem;
+  border-radius: 50%; background: rgb(21 33 27 / .14); border: 2px solid rgb(21 33 27 / .35);
+  pointer-events: none; opacity: 0; transition: opacity .2s;
+}
+.sw-finger.show { opacity: 1; }
+.sw-foot { display: flex; align-items: center; gap: .4rem; padding-top: .7rem; border-top: 1px solid var(--line); }
+.sw-average { margin: 0 auto 0 0; white-space: nowrap; font-size: .85rem; color: var(--muted); }
+.sw-average b { font: 600 1rem var(--mono); color: var(--cherry-text); }
+.sw-foot button { white-space: nowrap; border: 1px solid var(--line); background: #fff; border-radius: 99px; padding: .35rem .8rem; font-size: .8rem; font-weight: 500; }
+.sw-foot button:hover { border-color: var(--forest); }
+
 /* ---------- Dark cupping section ---------- */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 7vw, 6rem); align-items: center; }
 .split-top { align-items: start; }
@@ -334,6 +423,7 @@ legend b { color: var(--cherry); }
   .glance li:nth-child(3) { padding-left: 0; border-left: 0; }
   .glance li:nth-child(n+3) { border-top: 1px solid var(--line); }
   .tile, .tile-wide { grid-column: span 6; }
+  .protos { grid-template-columns: minmax(0, 1fr); }
   .roadmap { grid-template-columns: 1fr 1fr; }
   .sticky { position: static; }
 }
