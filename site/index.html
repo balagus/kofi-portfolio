@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sensory Grading Tool — offline-first coffee grading</title>
+  <meta name="description" content="Grade coffee with one hand and no signal. Offline-first sensory grading with timed cupping sessions and blind mode. Your data stays yours.">
+  <meta name="theme-color" content="#f3efe6">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top"><img src="favicon.svg" alt="" width="26" height="26">Sensory Grading Tool</a>
+      <nav aria-label="Sections">
+        <a href="#grading">Grading</a>
+        <a href="#sessions">Cupping</a>
+        <a href="#data">Your data</a>
+        <a href="#roadmap">Roadmap</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="pill-label"><span class="dot" aria-hidden="true"></span>Offline-first sensory grading</p>
+          <h1>Taste first.<br><em>Signal optional.</em></h1>
+          <p class="lead">A grading tool for coffee professionals that works at the bench, the washing station or the farm gate. One hand, no network, no account.</p>
+          <p class="actions">
+            <a class="button" href="#grading">See how it works <span aria-hidden="true">→</span></a>
+            <a class="button ghost" href="#roadmap">What is coming</a>
+          </p>
+          <p class="hint"><span aria-hidden="true">↘</span> The phone is a working sketch of the Quick form. Try it.</p>
+        </div>
+
+        <div class="device">
+          <div class="float float-a" aria-hidden="true"><span class="check">✓</span>Draft saved on device</div>
+          <div class="float float-b" aria-hidden="true"><span class="bars"><i></i><i></i><i></i></span>No service</div>
+
+          <div class="phone" role="group" aria-label="Interactive illustration of the Quick grading form">
+            <div class="screen">
+              <div class="status" aria-hidden="true"><span>9:41</span><span class="island"></span><span>Offline</span></div>
+              <p class="screen-title">Washed lot 12 <span>Quick</span></p>
+
+              <fieldset>
+                <legend>Overall <b>*</b></legend>
+                <div class="scale" data-single>
+                  <button type="button" aria-pressed="false">1</button><button type="button" aria-pressed="false">2</button><button type="button" aria-pressed="false">3</button><button type="button" aria-pressed="false">4</button><button type="button" aria-pressed="false">5</button><button type="button" aria-pressed="false">6</button><button type="button" aria-pressed="true">7</button><button type="button" aria-pressed="false">8</button><button type="button" aria-pressed="false">9</button>
+                </div>
+              </fieldset>
+
+              <label class="slider">Acidity <output>4</output><input type="range" min="0" max="5" value="4"></label>
+              <label class="slider">Sweetness <output>3</output><input type="range" min="0" max="5" value="3"></label>
+              <label class="slider">Body <output>2</output><input type="range" min="0" max="5" value="2"></label>
+
+              <fieldset>
+                <legend>Flavor notes</legend>
+                <div class="chips">
+                  <button type="button" aria-pressed="true">Fruity</button>
+                  <button type="button" aria-pressed="true">Floral</button>
+                  <button type="button" aria-pressed="false">Chocolate</button>
+                  <button type="button" aria-pressed="false">Nutty</button>
+                  <button type="button" aria-pressed="false">Caramel</button>
+                  <button type="button" aria-pressed="false">Spicy</button>
+                  <button type="button" aria-pressed="false">Earthy</button>
+                </div>
+              </fieldset>
+              <div class="fake-button" aria-hidden="true">Submit</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <ul class="wrap glance" aria-label="At a glance">
+        <li><span class="num">01</span><strong>No signal needed</strong>The phone is the source of truth</li>
+        <li><span class="num">02</span><strong>No account needed</strong>Local grading needs no server</li>
+        <li><span class="num">03</span><strong>No typing needed</strong>Taps and sliders finish a grading</li>
+        <li><span class="num">04</span><strong>No app store needed</strong>Installs from the browser</li>
+      </ul>
+    </section>
+
+    <section class="wrap block" id="grading">
+      <header class="section-head reveal">
+        <p class="eyebrow">Grading</p>
+        <h2>Eyes on the cup, <em>not the screen</em></h2>
+        <p>Large targets, few of them, within reach of your thumb.</p>
+      </header>
+
+      <div class="bento">
+        <article class="tile tile-wide reveal">
+          <div class="tile-art art-hand" aria-hidden="true">
+            <span class="stepper"><i>−</i><b>2</b><i>+</i></span>
+            <span class="mini-chip on">Fruity</span>
+            <span class="mini-chip">Nutty</span>
+            <span class="mini-chip on">Floral</span>
+          </div>
+          <h3>Built for one hand</h3>
+          <p>Sliders, steppers, flavour chips and defect tap-counters, with haptic feedback where the device supports it.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-art art-save" aria-hidden="true">
+            <span class="saved"><span class="pulse"></span>Draft saved</span>
+          </div>
+          <h3>Nothing gets lost</h3>
+          <p>Drafts save as you go. Lock the phone or reload mid-grade and you land where you left off.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-art art-photo" aria-hidden="true">
+            <span class="photo"><span class="size">≤ 1 MB</span></span>
+          </div>
+          <h3>Photos beside the score</h3>
+          <p>Attach a picture of the sample. It is compressed, kept on your device and included in backups.</p>
+        </article>
+
+        <article class="tile tile-wide tile-forms reveal">
+          <h3>Four forms ready to use</h3>
+          <ul class="forms">
+            <li><strong>Quick</strong><span>The default. A fast grade for café and everyday use.</span></li>
+            <li><strong>CVA Descriptive</strong><span>Aroma descriptors and 0–15 intensities.</span></li>
+            <li><strong>CVA Affective</strong><span>9-point impression of quality, with defects.</span></li>
+            <li><strong>Legacy SCA 100-point</strong><span>The familiar cupping score sheet structure.</span></li>
+          </ul>
+        </article>
+      </div>
+      <p class="note">Forms follow the structure of the named standards. This project is not affiliated with or endorsed by the SCA.</p>
+    </section>
+
+    <section class="dark" id="sessions">
+      <div class="wrap block split">
+        <div class="reveal">
+          <p class="eyebrow">Cupping sessions</p>
+          <h2>The table, <em>timed for you</em></h2>
+          <p class="lead">Run a full cupping across several cups on one device. Each stage shows only the attributes that matter at that moment.</p>
+          <ul class="ticks">
+            <li>Countdown and count-up timers with chimes</li>
+            <li>Timers stay correct after the app is backgrounded or restarted</li>
+            <li>Pause, resume or jump between stages</li>
+            <li>Blind mode: neutral cup labels until you reveal</li>
+          </ul>
+        </div>
+
+        <div class="panel reveal">
+          <div class="stage">
+            <p class="stage-count">Stage <span id="stage-number">2</span> of 8</p>
+            <div class="ring">
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle class="ring-track" cx="100" cy="100" r="90"/>
+                <circle class="ring-fill" id="ring" cx="100" cy="100" r="90"/>
+              </svg>
+              <div class="ring-text">
+                <h3 id="stage-name">Pour &amp; Steep</h3>
+                <p class="timer" id="timer">04:00</p>
+              </div>
+            </div>
+            <button type="button" class="button small" id="timer-toggle">Start timer</button>
+          </div>
+          <div class="stage-tabs" role="group" aria-label="Example stages">
+            <button type="button" aria-pressed="true" data-n="2" data-name="Pour &amp; Steep" data-seconds="240">Steep</button>
+            <button type="button" aria-pressed="false" data-n="5" data-name="Hot Pass (~70°C)" data-seconds="600">Hot</button>
+            <button type="button" aria-pressed="false" data-n="6" data-name="Warm Pass (~55°C)" data-seconds="600">Warm</button>
+            <button type="button" aria-pressed="false" data-n="7" data-name="Cool Pass (~38°C)" data-seconds="300">Cool</button>
+          </div>
+          <ul class="cups">
+            <li><i aria-hidden="true"></i><b>Cup 1</b><span data-secret="Washed lot 12">Hidden</span></li>
+            <li><i aria-hidden="true"></i><b>Cup 2</b><span data-secret="Natural lot 4">Hidden</span></li>
+            <li><i aria-hidden="true"></i><b>Cup 3</b><span data-secret="Honey lot 7">Hidden</span></li>
+          </ul>
+          <button type="button" class="button ghost small" id="reveal" aria-pressed="false">Reveal all</button>
+          <p class="note">Illustration with made-up samples.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap block split split-top" id="data">
+      <div class="reveal sticky">
+        <p class="eyebrow">Your data</p>
+        <h2>Stored with you, <em>readable for years</em></h2>
+        <p class="lead">Free, local use keeps everything on your device. Taking it elsewhere is one file.</p>
+      </div>
+      <dl class="facts">
+        <div class="reveal"><dt><span class="num">01</span>Searchable history</dt><dd>Filter by date, form, sample or session. Edit, delete and undo.</dd></div>
+        <div class="reveal"><dt><span class="num">02</span>Backup and restore</dt><dd>Export to a single file and import on another device. Records merge without duplicating.</dd></div>
+        <div class="reveal"><dt><span class="num">03</span>Faithful playback</dt><dd>Every grading remembers the exact form version it was scored on.</dd></div>
+        <div class="reveal"><dt><span class="num">04</span>Storage protection</dt><dd>The app asks the browser to keep your data and prompts a backup if it will not.</dd></div>
+      </dl>
+    </section>
+
+    <section class="tint" id="roadmap">
+      <div class="wrap block">
+        <header class="section-head reveal">
+          <p class="eyebrow">Roadmap</p>
+          <h2>From one cup to <em>the whole chain</em></h2>
+          <p>Everything below is still in progress or planned. Details may change.</p>
+        </header>
+        <ol class="roadmap">
+          <li class="reveal is-now"><span class="tag">In progress</span><h3>Make it yours</h3><p>Editors for your own forms and session stages. QR identity cards for producers and plots. Optional accounts. Wider Hungarian translation.</p></li>
+          <li class="reveal"><span class="tag">Next</span><h3>Sync</h3><p>Use several devices offline and reconcile them later, photos included.</p></li>
+          <li class="reveal"><span class="tag">Planned</span><h3>Compare and calibrate</h3><p>Browse and chart gradings, and see each grader’s leniency against the group.</p></li>
+          <li class="reveal"><span class="tag">Planned</span><h3>Farm-to-cup traceability</h3><p>Follow a cup back through roast, green lot and processing to the producer.</p></li>
+          <li class="reveal"><span class="tag">Planned</span><h3>Live tasting rooms</h3><p>Remote participants, a shared timer and a host-controlled blind reveal.</p></li>
+          <li class="reveal"><span class="tag">Later</span><h3>Further afield</h3><p>Paper score sheet scanning, tea, beer and whiskey presets, and native apps.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="wrap block reveal">
+        <h2>For the people who <em>taste for a living</em></h2>
+        <ul class="audience" aria-label="Who it is for">
+          <li>Q graders</li><li>Washing-station teams</li><li>Roasters</li><li>Baristas</li><li>Producers</li>
+        </ul>
+        <a class="button" href="#top">Back to the top <span aria-hidden="true">↑</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span class="brand"><img src="favicon.svg" alt="" width="22" height="22">Sensory Grading Tool</span>
+      <p>A prototype in active development</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
